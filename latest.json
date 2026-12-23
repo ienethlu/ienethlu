@@ -1,0 +1,13 @@
+{
+ "version": "3.0.0",
+ "date": "2026-12-24",
+ "url": "https://raw.githubusercontent.com/ienethlu/ienethlu/pc-power-monitor/PC-Power-Monitor-3.0.0.exe",
+ "sha256": "47fd3dcf27949f980a849a704dae0ecc3f9fbcfa6e3c93326b0cf10fc71fb55d",
+ "size": 715264,
+ "notes": [
+  "New dark glass look",
+  "Hour, day, week, month and year graphs",
+  "PC uptime, laptops and automatic screen detection"
+ ],
+ "sig": "IDWJKnDafnEapgbsD/VsSww1j0bl4G/ZkZMzk7W/9spRhww5VP6NAu8ScoxkTlXGpkCa/S5CgsZeN52BNGpVQO27lQ56aU9psJm4AfjisOjNF7xCtMWHKnoI+VRkeej+SrSUaZl+xExvG+HXLcSJrgWwJNUJJtdMwTNwxFRIW/SxP1Zve/Him0JrWb5jLz0Fdghx3JajdvyS7OCuV0HcQBuMMj35t2MIj94H2tGFV2c1CpopFFZYkOy8J6issnQVkSRcHyyZ2+xIBjEjNCYr5kOJ7mcsb/m/zYMCpr+PW0y/ZttLXGhZ7vOtx3soDeR+jsVNU7e+t3xKV1yCu9HG7zezRUgCabfWf6yc0VFZ3o18209GRUGzpKyuAYlGRyRUKUn0nv0ZOZkv4AidFJUZgfMfDUjXBRU9EAyfcZHHdSK3WEQujiSUJH2sDk7PfAO2bQeCaVTvkK+gNKKveKyv4x8xRjYp7cob/EQ/m86dGKWmypHM3pRS3toH3EA19gei"
+}
