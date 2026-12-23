@@ -1,13 +1,11 @@
 {
- "version": "3.0.0",
+ "version": "3.0.1",
  "date": "2026-12-24",
- "url": "https://raw.githubusercontent.com/ienethlu/ienethlu/pc-power-monitor/PC-Power-Monitor-3.0.0.exe",
- "sha256": "47fd3dcf27949f980a849a704dae0ecc3f9fbcfa6e3c93326b0cf10fc71fb55d",
+ "url": "https://raw.githubusercontent.com/ienethlu/ienethlu/pc-power-monitor/PC-Power-Monitor-3.0.1.exe",
+ "sha256": "d51be5dcd71a27651172561edb3b691fea7c21d6ad8a63f66c0cfd78867c335b",
  "size": 715264,
  "notes": [
-  "New dark glass look",
-  "Hour, day, week, month and year graphs",
-  "PC uptime, laptops and automatic screen detection"
+  "The Day graph now says when part of the day was recorded before hourly records began"
  ],
- "sig": "IDWJKnDafnEapgbsD/VsSww1j0bl4G/ZkZMzk7W/9spRhww5VP6NAu8ScoxkTlXGpkCa/S5CgsZeN52BNGpVQO27lQ56aU9psJm4AfjisOjNF7xCtMWHKnoI+VRkeej+SrSUaZl+xExvG+HXLcSJrgWwJNUJJtdMwTNwxFRIW/SxP1Zve/Him0JrWb5jLz0Fdghx3JajdvyS7OCuV0HcQBuMMj35t2MIj94H2tGFV2c1CpopFFZYkOy8J6issnQVkSRcHyyZ2+xIBjEjNCYr5kOJ7mcsb/m/zYMCpr+PW0y/ZttLXGhZ7vOtx3soDeR+jsVNU7e+t3xKV1yCu9HG7zezRUgCabfWf6yc0VFZ3o18209GRUGzpKyuAYlGRyRUKUn0nv0ZOZkv4AidFJUZgfMfDUjXBRU9EAyfcZHHdSK3WEQujiSUJH2sDk7PfAO2bQeCaVTvkK+gNKKveKyv4x8xRjYp7cob/EQ/m86dGKWmypHM3pRS3toH3EA19gei"
+ "sig": "yUDt3aBgE7W6RRpcDtQHbOU7ppa/zGcd+qYPE+dlR+GTzBbX1PfYe+0qb8gAPlaaquaZJqG1m5AoAIiS7PRgM77BPbA0/unoKNik3zpQCbF5L4wxAUgFFeSCxT/uonfdH09MN45B+HtxEM9q1LA3R2Bk4qlMx1BGKGMp467n2isnAmb92GZFB5Dy4gtnRYAXndplcXSNT124Aq3INADH5skjxkFcSnK5Ekx8g59g4+r//ezI3A76kiE5zpa29ieoAv1xamV9Fs1Kfj3vv8pps/k8S19jok8pkpdt5lbsHrxtV0LpFRifqO8Uo8KSNNMI/YfN+QcFEgwiudXokCxqoVxr5BbONhr4ddQEh73iXBBvav2eItCGj9TU0XSnZyKkNKapsHBhvfDruAkxE8JEePXXGP0BpfLanAnwqHHNVuE6mQBZhWC2xqVvckPPmgobGLhGtE26u8zhvBjUR8Jr3EOUYmV0wRhvZb9eytktLvVHjftaKKiAKWkGP9e3KMHz"
 }
